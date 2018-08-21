@@ -6,3 +6,4 @@ Opcje eksportu do pliku APK są w _App Inventor_ umieszczone w menu _Build_:
 
 Zgodnie z zapowiedzią pomijamy na razie opcje eksportu do sklepu Google. Najbardziej podstawowym sposobem eksportu jest zapisanie pliku .apk na urządzenie w którym aktualnie otwarty jest _App Inventor_, czyli opcja _App (save .apk to my computer)_. Po wybraniu tej opcji pojawia się okienko informujące o postępie kompilacji projektu a następnie okno umożliwiające zapis pliku.
 ![SaveToApkCompile](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/save_to_apk_compile.png)
+![SaveToApkFileDialog](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/save_to_apk_save_dialog.PNG)
