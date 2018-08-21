@@ -9,3 +9,5 @@ Zgodnie z zapowiedzią pomijamy na razie opcje eksportu do sklepu Google. Najbar
 ![SaveToApkFileDialog](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/save_to_apk_save_dialog.PNG)
 
 Druga opcja - _App (provide QR code for .apk)_ - pozwala na wygenerowanie tymczasowego linku do pliku APK, który umieszczony zostaje w internecie na 2 godziny. Proces przebiega tak samo jak przy pierwszym sposobie, a na koniec wyświetlony zostaje wygenerowany QR-code, wraz z informacją o ograniczeniu czasowym istnienia linku.
+
+![SaveToApkBarcode](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/save_to_apk_barcode.PNG)
