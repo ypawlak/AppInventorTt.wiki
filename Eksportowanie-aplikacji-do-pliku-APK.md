@@ -2,5 +2,5 @@ Poniższy toturial ma na celu uzyskanie pliku APK, za pomocą którego będziemy
 
 
 Opcje eksportu do pliku APK są w _App Inventor_ umieszczone w menu _Build_:
- 
+![Menu Build](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/build_menu.PNG)
 
