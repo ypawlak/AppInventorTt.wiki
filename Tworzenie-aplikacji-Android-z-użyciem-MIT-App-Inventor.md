@@ -1,0 +1,1 @@
+[Eksport aplikacji do pliku APK - minitutorial](https://github.com/ypawlak/AppInventorTt/wiki/Eksportowanie-aplikacji-do-pliku-APK)
