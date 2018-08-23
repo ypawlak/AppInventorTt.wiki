@@ -31,7 +31,8 @@ W środowisku _App Inventor_ istnieją dwa rodzaje zmiennych globalne i lokalne.
 
 Poza blokiem inicjalizującym zmienną globalną w kategorii _Variables_ mamy też bloki _get_ i _set_, które służą do wspomnianego odczytu i zapisu zmiennej.
 
-Dodajemy więc blok z nową zmienną, którą nazywamy licznikKrokow (dobrym zwyczajem jest brak spacji oraz polskich znaków w nazwach zmiennych; dobrym zwyczajem jest też nazywanie zmiennych zgodnie z ich przeznaczeniem). Zgodnie z planem chcemy zwiększać licznik o 1, w momencie gdy akcelerometr wykryje wstrząs. Dokładnie w tym momencie jest wywoływane zdarzenie _Shaking_ akcelerometra. Przy użyciu operacji _get_ i _set_ na zmiennej _licznikKrokow_ oprogramuj zdarzenie _Shaking_.
+Dodajemy więc blok z nową zmienną, którą nazywamy licznikKrokow (dobrym zwyczajem jest brak spacji oraz polskich znaków w nazwach zmiennych; dobrym zwyczajem jest też nazywanie zmiennych zgodnie z ich przeznaczeniem). Zgodnie z planem chcemy zwiększać licznik o 1, w momencie gdy akcelerometr wykryje wstrząs oraz wyświetlić ten wynik na ekranie. Dokładnie w tym momencie jest wywoływane zdarzenie _Shaking_ akcelerometra. Oprogramuj zdarzenie _Shaking_ używając operacji _get_ i _set_ na zmiennej _licznikKrokow_ oraz wyświetlając aktualną (po zwiększeniu) wartość licznika na ekran.
+
 
 
 
