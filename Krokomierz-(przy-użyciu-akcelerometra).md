@@ -33,7 +33,11 @@ Poza blokiem inicjalizującym zmienną globalną w kategorii _Variables_ mamy te
 
 Dodajemy więc blok z nową zmienną, którą nazywamy _licznikKrokow_ (dobrym zwyczajem jest brak spacji oraz polskich znaków w nazwach zmiennych; dobrym zwyczajem jest też nazywanie zmiennych zgodnie z ich przeznaczeniem). Zgodnie z planem chcemy zwiększać licznik o 1, w momencie gdy akcelerometr wykryje wstrząs oraz wyświetlić ten wynik na ekranie. Dokładnie w tym momencie jest wywoływane zdarzenie _Shaking_ akcelerometra. Oprogramuj zdarzenie _Shaking_ używając operacji _get_ i _set_ na zmiennej _licznikKrokow_ oraz wyświetlając aktualną (po zwiększeniu) wartość licznika na ekran.
 
-Obrazek przedstawiający poprawne ułożenie bloków:
-![](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/shaking_prog1.PNG)
+
+<details>
+   <summary>Obrazek przedstawiający poprawne ułożenie bloków:</summary>
+   ![](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/shaking_prog1.PNG)
+</details>
+
 
 
