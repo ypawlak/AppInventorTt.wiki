@@ -12,6 +12,6 @@ W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplik
    linii poziomej.
   </details>
 
-</br></br>
 
-2. 
+2. Następnie należy dodać do komponentów ekranu akcelerometr - przeciągnąć _AccelerometerSensor_ z menu czujników (_Sensors_). Po przeciągnięciu akcelerometr będzie widoczny w dolnym panelu niewidocznych komponentów (_Non-visible components_) oraz w ogólnym panelu _Components_ po prawej stronie.
+![Dodanie komponentu akcelerometru](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/krokomierz_accelerometer.PNG)
