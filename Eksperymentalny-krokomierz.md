@@ -1,4 +1,4 @@
-W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplikacji liczącej kroki użytkownika idącego z telefonem w kieszeni. Akcelerometr to urządzenie znajdujące się w większości telefonów z systemem Android, które mierzy przyspieszenie osiągane przez telefon w danej chwili. Mówiąc prościej akcelerometr jest w stanie wykryć kiedy telefon się rusza oraz powiedzieć, w którym kierunku i z jakim przyspieszeniem. Nasz projektowany krokomierz działa według bardzo prostej zasady - w momencie gdy akcelerometr wykryje wstrząs traktujemy to jako krok.
+W poniższym tutorialu stworzymy aplikację, która wykorzystując akcelerometr będzie liczyła kroki użytkownika idącego z telefonem w kieszeni. Akcelerometr to urządzenie znajdujące się w większości telefonów z systemem Android, które mierzy przyspieszenie osiągane przez telefon w danej chwili. Mówiąc prościej akcelerometr jest w stanie wykryć kiedy telefon się rusza oraz powiedzieć, w którym kierunku i z jakim przyspieszeniem. Nasz projektowany krokomierz działa według bardzo prostej zasady - w momencie gdy akcelerometr wykryje wstrząs traktujemy to jako krok.
 
 ### 1. Układ ekranu
 
