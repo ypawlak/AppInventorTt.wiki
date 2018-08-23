@@ -10,7 +10,7 @@ W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplik
   </details>
 
 
-2. Następnie należy dodać do komponentów ekranu akcelerometr - przeciągnąć _AccelerometerSensor_ z menu czujników (_Sensors_). Po przeciągnięciu akcelerometr będzie widoczny w dolnym panelu niewidocznych komponentów (_Non-visible components_) oraz w ogólnym panelu _Components_ po prawej stronie.
+2. Następnie dodaj do komponentów ekranu akcelerometr - przeciągnij _AccelerometerSensor_ z menu czujników (_Sensors_) na ekran. Po przeciągnięciu akcelerometr będzie widoczny w dolnym panelu niewidocznych komponentów (_Non-visible components_) oraz w ogólnym panelu _Components_ po prawej stronie.
 ![Dodanie komponentu akcelerometru](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/krokomierz_accelerometer.PNG)
 
 3. Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania działania aplikacji w panelu _Blocks_. Zgodnie z założeniami chcemy powiększać o 1 (w informatyce mądrze mówi się na tę operację _inkrementacja_) nasz licznik kroków w momencie, gdy akcelerometr wykryje wstrząs. W jaki sposób będziemy jednak przechowywać ten licznik? Będziemy musieli użyć do tego _zmiennej_.
