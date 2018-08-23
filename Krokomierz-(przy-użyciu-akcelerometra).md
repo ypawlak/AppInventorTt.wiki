@@ -11,3 +11,7 @@ W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplik
    <i>HorizontalArrangement</i> (poziome ułożenie) z menu <i>Layout</i> (układ), żeby zapewnić ich położenie w tej samej 
    linii poziomej.
   </details>
+
+</br></br>
+
+2. 
