@@ -35,7 +35,7 @@ Dodajemy więc blok z nową zmienną, którą nazywamy _licznikKrokow_ (dobrym z
 
 
 <details>
-   <summary>Obrazek przedstawiający poprawne ułożenie bloków:</summary>
+   <summary>Skrypt na tym etapie</summary>
    <img src="https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/shaking_prog1.PNG"/>
 </details>
 
