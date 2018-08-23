@@ -1,6 +1,6 @@
-W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplikacji liczącej kroki użytkownika idącego z telefonem w kieszeni. Akcelerometr to urządzenie znajdujące się w większości telefonów z systemem Android, które mierzy przyspieszenie osiągane przez telefon w danej chwili. Mówiąc prościej akcelerometr jest w stanie wykryć kiedy telefon się rusza oraz powiedzieć, w którym kierunku i z jakim przyspieszeniem. Nasz projektowany krokomierz jest bardzo prosty - w momencie gdy akcelerometr wykryje wstrząs traktujemy to jako krok.
+W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplikacji liczącej kroki użytkownika idącego z telefonem w kieszeni. Akcelerometr to urządzenie znajdujące się w większości telefonów z systemem Android, które mierzy przyspieszenie osiągane przez telefon w danej chwili. Mówiąc prościej akcelerometr jest w stanie wykryć kiedy telefon się rusza oraz powiedzieć, w którym kierunku i z jakim przyspieszeniem. Nasz projektowany krokomierz działa według bardzo prostej zasady - w momencie gdy akcelerometr wykryje wstrząs traktujemy to jako krok.
 
-## Układ ekranu
+## 1. Układ ekranu
 
 Na początek w panelu _Designer_ zaprojektuj wygląd ekranu, tak żeby odpowiadał poniższemu rysunkowi:
 
@@ -17,9 +17,9 @@ Na początek w panelu _Designer_ zaprojektuj wygląd ekranu, tak żeby odpowiada
 Następnie dodaj do komponentów ekranu akcelerometr - przeciągnij _AccelerometerSensor_ z menu czujników (_Sensors_) na ekran. Po przeciągnięciu akcelerometr będzie widoczny w dolnym panelu niewidocznych komponentów (_Non-visible components_) oraz w ogólnym panelu _Components_ po prawej stronie.
 ![Dodanie komponentu akcelerometru](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/krokomierz_accelerometer.PNG)
 
-## Zaprogramowanie licznika
+## 2. Zaprogramowanie licznika
 
-Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania działania aplikacji w panelu _Blocks_. Zgodnie z założeniami chcemy powiększać o 1 (w informatyce mądrze mówi się na tę operację _inkrementacja_) nasz licznik kroków w momencie, gdy akcelerometr wykryje wstrząs. W jaki sposób będziemy jednak przechowywać ten licznik? Będziemy musieli użyć do tego _zmiennej_.
+Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania działania aplikacji w panelu _Blocks_. Zgodnie z założeniami, chcemy powiększać o 1 (w informatyce mądrze mówi się na tę operację _inkrementacja_) nasz licznik kroków, w momencie, gdy akcelerometr wykryje wstrząs. W jaki sposób będziemy jednak przechowywać ten licznik? Będziemy musieli użyć do tego _zmiennej_.
 ### Zmienna
 to element programu, któremu nadajemy nazwę, służący do przechowywania różnych wartości. Przed użyciem należy wprowadzić zmienną do programu - zadeklarować że będzie istniała zmienna o takiej nazwie oraz przypisać jej początkową wartość (inicjalizacja). Po zadeklarowaniu możemy odczytywać i zapisywać zmienną - odczyt to pobranie aktualnie przechowywanej przez nią wartości, zapis to przypisanie zmiennej nowej wartości.
 
