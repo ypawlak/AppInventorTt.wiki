@@ -23,7 +23,8 @@ Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania
 ### Zmienna
 to element programu, któremu nadajemy nazwę, służący do przechowywania różnych wartości. Przed użyciem nale_ży wprowadzić zmienną do programu - zadeklarować że będzie istniała zmienna o takiej nazwie oraz przypisać jej początkową wartość (inicjalizacja). Po zadeklarowaniu możemy odczytywać i zapisywać zmienną - odczyt to pobranie aktualnie przechowywanej przez nią wartości, zapis to przyporządkowanie zmiennej nowej wartości.
 
-W środowisku _App Inventor_ istnieją dwa rodzaje zmiennych globalne i lokalne. Na razie zajmiemy się tylko globalnymi. Zmienną globalną jednocześnie deklaruje się i inicjalizuje blokiem _initialize global [nazwa zmiennej] to _
+W środowisku _App Inventor_ istnieją dwa rodzaje zmiennych globalne i lokalne. Na razie zajmiemy się tylko globalnymi. Zmienną globalną jednocześnie deklaruje się i inicjalizuje blokiem _initialize global [nazwa zmiennej] to_ do którego należy doczepić wartość początkową, którą chcemy przypisać do zmiennej. Blok ten możemy znaleźć w blokach wbudowanych (ang. _Built-in_), pod kategorią _Variables_ (ang. _zmienne_):
+
 
 
 
