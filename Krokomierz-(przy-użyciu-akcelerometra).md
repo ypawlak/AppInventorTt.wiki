@@ -1,10 +1,7 @@
-W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplikacji liczącej kroki użytkownika idącego z telefonem w kieszeni.
+W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplikacji liczącej kroki użytkownika idącego z telefonem w kieszeni. Akcelerometr to urządzenie znajdujące się w większości telefonów z systemem Android, które mierzy przyspieszenie osiągane przez telefon w danej chwili. Mówiąc prościej akcelerometr jest w stanie wykryć kiedy telefon się rusza oraz powiedzieć, w którym kierunku i z jakim przyspieszeniem. Nasz projektowany krokomierz jest bardzo prosty - w momencie gdy akcelerometr wykryje wstrząs traktujemy to jako krok.
 
 1. Na początek w panelu _Designer_ zaprojektuj wygląd ekranu, tak żeby odpowiadał poniższemu rysunkowi:
-
-
   ![Ekran krokomierza](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/krokomierz_layout.PNG)
-
   <details>
    <summary>Podpowiedź</summary>
    Potrzebne będą 3 przyciski i jedna etykieta (<i>Label</i>). Przyciski START i STOP trzeba umieścić w elemencie 
@@ -15,3 +12,8 @@ W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplik
 
 2. Następnie należy dodać do komponentów ekranu akcelerometr - przeciągnąć _AccelerometerSensor_ z menu czujników (_Sensors_). Po przeciągnięciu akcelerometr będzie widoczny w dolnym panelu niewidocznych komponentów (_Non-visible components_) oraz w ogólnym panelu _Components_ po prawej stronie.
 ![Dodanie komponentu akcelerometru](https://github.com/ypawlak/AppInventorTt/blob/master/WikiImages/krokomierz/krokomierz_accelerometer.PNG)
+
+3. Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania działania aplikacji w panelu _Blocks_. Zgodnie z założeniami chcemy powiększać o 1 (w informatyce mądrze mówi się na tę operację _inkrementacja_) nasz licznik kroków w momencie, gdy akcelerometr wykryje wstrząs. W jaki sposób będziemy jednak przechowywać ten licznik? Będziemy musieli użyć do tego _zmiennej_.
+### Zmienna
+to element programu
+
