@@ -15,7 +15,9 @@ W poniższym tutorialu spróbujemy wykorzystać akcelerometr do stworzenia aplik
 
 3. Po zaprojektowaniu ekranu w panelu _Designer_ możemy przejść do programowania działania aplikacji w panelu _Blocks_. Zgodnie z założeniami chcemy powiększać o 1 (w informatyce mądrze mówi się na tę operację _inkrementacja_) nasz licznik kroków w momencie, gdy akcelerometr wykryje wstrząs. W jaki sposób będziemy jednak przechowywać ten licznik? Będziemy musieli użyć do tego _zmiennej_.
 ### Zmienna
-to element programu, któremu nadajemy nazwę, i w którym możemy przechowywać różne wartości. Wprowadzanie zmiennej do programu to inicjalizacja*, wtedy właśnie nadaje jej się nazwę. Operacje, które możemy wykonać na zmiennej po jej inicjalizacji to odczyt aktualnie przechowywanej przez nią wartości lub zapis jakiejś wartości do zmiennej (zmiana wartości która jest przechowywana przez zmienną).
+to element programu, któremu nadajemy nazwę, służący do przechowywania różnych wartości. Przed użyciem należy wprowadzić zmienną do programu - zadeklarować że będzie istniała zmienna o takiej nazwie oraz przypisać jej początkową wartość (inicjalizacja). Po zadeklarowaniu możemy odczytywać i zapisywać zmienną - odczyt to pobranie aktualnie przechowywanej przez nią wartości, zapis to przyporządkowanie zmiennej nowej wartości.
+
+
 
 
 
