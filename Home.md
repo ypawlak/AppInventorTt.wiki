@@ -3,4 +3,4 @@ Tutorial jest wprowadzeniem do programowania dla początkujących, przy użyciu 
 
 [Minitutorial - eksport aplikacji do pliku APK](https://github.com/ypawlak/AppInventorTt/wiki/Eksportowanie-aplikacji-do-pliku-APK)
 
-[Tutorial aplikacja - eksperymentalny krokomierz](https://github.com/ypawlak/AppInventorTt/wiki/Eksperymentalny-krokomierz)
+[Tutorial aplikacja - eksperymentalny krokomierz](https://github.com/ypawlak/AppInventorTt/wiki/Krokomierz)
